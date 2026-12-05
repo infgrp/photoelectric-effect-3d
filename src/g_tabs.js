@@ -77,7 +77,7 @@ const TABS = {
       <p>1905년 아인슈타인은 빛이 에너지 $hf$ 를 가진 알갱이(광자, 빛알)의 흐름이라고 보았다. 화면은 <b>에너지 사다리</b>이다: 위로 갈수록 에너지가 크고, 점선(진공 준위)보다 높이 올라간 전자만 금속 밖으로 나간다.</p>${lg([[COL.e, "전자"], ["#ffd24a", "일함수 W"], ["#66e09a", "운동 에너지 Eₖ"], ["#b98cff", "빛알이 준 에너지 hf"]])}</section>
       <section class="card"><h3>그래프</h3><canvas id="graph" class="gr" width="500" height="430"></canvas></section>
       ${stagesCard()}
-      ${eqCard("식", [[H`E = hf = \frac{hc}{\lambda},\quad h = 6.63\times10^{-34}\ \text{J·s}`, "빛알 하나의 에너지 (h: 플랑크 상수)"], [H`E_{k,\max} = hf - W`, "아인슈타인의 광전 방정식"], [H`W = hf_0 = \frac{hc}{\lambda_0}`, "문턱 진동수 f₀, 문턱 파장 λ₀"], [H`E\,[\text{eV}] = \frac{1240}{\lambda\,[\text{nm}]}`, "계산할 때 쓰기 좋은 꼴"]])}
+      ${eqCard("식", [[H`E = hf = \frac{hc}{\lambda},\quad h = 6.63\times10^{-34}\ \text{J}\cdot\text{s}`, "빛알 하나의 에너지 (h: 플랑크 상수)"], [H`E_{k,\max} = hf - W`, "아인슈타인의 광전 방정식"], [H`W = hf_0 = \frac{hc}{\lambda_0}`, "문턱 진동수 f₀, 문턱 파장 λ₀"], [H`E\,[\text{eV}] = \frac{1240}{\lambda\,[\text{nm}]}`, "계산할 때 쓰기 좋은 꼴"]])}
       <section class="card"><h3>파동설과 광양자설</h3><table class="cmp" id="ptab"><tr><th>실험 결과</th><th>광양자설의 설명</th></tr>
         <tr data-s="3"><td>문턱 진동수가 있다</td><td>빛알 하나가 전자 하나에게 에너지를 준다. $hf < W$ 이면 몇 개가 와도 못 나온다</td></tr>
         <tr data-s="4"><td>빛을 비추자마자 나온다</td><td>에너지를 한꺼번에 받으므로 모을 시간이 필요 없다</td></tr>
